@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 320"
+     role="img"
+     aria-labelledby="title description">
+  <title id="title">Cameron Ash - Software, AI Workflows, Cloud, and Sports Analytics</title>
+  <desc id="description">
+    A bold obsidian banner featuring a luminous cobalt-and-violet prismatic sphere,
+    flowing analytical trajectory curves, and a diagonal light streak behind
+    Cameron Ash's name.
+  </desc>
+
+  <defs>
+    <clipPath id="card-clip">
+      <rect width="1200" height="320" rx="20"/>
+    </clipPath>
+
+    <linearGradient id="canvas-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.5" stop-color="#080c17"/>
+      <stop offset="1" stop-color="#060912"/>
+    </linearGradient>
+
+    <radialGradient id="ambient-indigo" cx="50%" cy="50%" r="48%">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="0.45" stop-color="#6366f1" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#05070d" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb-base" cx="38%" cy="32%" r="68%">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.28" stop-color="#3b82f6"/>
+      <stop offset="0.62" stop-color="#4f46e5"/>
+      <stop offset="0.88" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </radialGradient>
+
+    <radialGradient id="orb-prism" cx="72%" cy="68%" r="58%">
+      <stop offset="0" stop-color="#e879f9" stop-opacity="0.72"/>
+      <stop offset="0.42" stop-color="#8b5cf6" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#1e1b4b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb-cyan" cx="28%" cy="72%" r="55%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#0ea5e9" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#05070d" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="orb-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bae6fd" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#818cf8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f0abfc" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="beam-grad" x1="0" y1="278" x2="1200" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.82" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wave-1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#818cf8" stop-opacity="0.65"/>
+      <stop offset="0.82" stop-color="#c084fc" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wave-2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="0.7" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <filter id="soft-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+
+    <filter id="beam-glow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="dot-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="text-shadow" x="-15%" y="-30%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#03050a" flood-opacity="0.78"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Deep obsidian background -->
+    <rect width="1200" height="320" fill="url(#canvas-bg)"/>
+    <rect width="1200" height="320" fill="url(#ambient-indigo)"/>
+
+    <!-- Subtle perspective data-arc backdrop -->
+    <g fill="none" aria-hidden="true">
+      <path d="M -40 245 C 210 215, 340 95, 600 155 C 845 210, 995 108, 1240 132"
+            stroke="url(#wave-1)" stroke-width="1.75"/>
+      <path d="M -40 205 C 230 250, 410 120, 625 182 C 835 242, 1020 148, 1240 176"
+            stroke="url(#wave-2)" stroke-width="1.25"/>
+      <path d="M -40 122 C 220 75, 420 205, 650 138 C 870 76, 1040 198, 1240 165"
+            stroke="url(#wave-2)" stroke-width="1" stroke-dasharray="4 6"/>
+    </g>
+
+    <!-- Soft ambient orb aura -->
+    <circle cx="600" cy="158" r="142" fill="#4f46e5" fill-opacity="0.22" filter="url(#soft-blur)" aria-hidden="true"/>
+
+    <!-- Prismatic central sphere -->
+    <g aria-hidden="true">
+      <circle cx="600" cy="158" r="118" fill="url(#orb-base)"/>
+      <circle cx="600" cy="158" r="118" fill="url(#orb-prism)"/>
+      <circle cx="600" cy="158" r="118" fill="url(#orb-cyan)"/>
+      <!-- Subtle dark upper-right crescent for dimensional depth -->
+      <circle cx="600" cy="158" r="118" fill="none" stroke="url(#orb-rim)" stroke-width="1.5"/>
+
+      <!-- Outer orbital rings -->
+      <circle cx="600" cy="158" r="138" fill="none"
+              stroke="#93c5fd" stroke-opacity="0.18" stroke-width="1"/>
+      <ellipse cx="600" cy="158" rx="228" ry="62"
+               transform="rotate(-11 600 158)"
+               fill="none" stroke="url(#orb-rim)" stroke-opacity="0.34" stroke-width="1.25"/>
+    </g>
+
+    <!-- Kinetic diagonal light streak (inspired by dynamic poster graphics) -->
+    <g aria-hidden="true">
+      <line x1="-20" y1="286" x2="1220" y2="48"
+            stroke="url(#beam-grad)" stroke-width="7" stroke-opacity="0.28" filter="url(#beam-glow)"/>
+      <line x1="-20" y1="286" x2="1220" y2="48"
+            stroke="url(#beam-grad)" stroke-width="2.2" filter="url(#beam-glow)"/>
+    </g>
+
+    <!-- Subtle analytical highlight points along the primary wave -->
+    <g aria-hidden="true">
+      <circle cx="248" cy="176" r="3" fill="#38bdf8" filter="url(#dot-glow)"/>
+      <circle cx="956" cy="146" r="3" fill="#c084fc" filter="url(#dot-glow)"/>
+      <circle cx="1055" cy="126" r="2.2" fill="#7dd3fc" opacity="0.8"/>
+      <circle cx="152" cy="212" r="2.2" fill="#818cf8" opacity="0.8"/>
+    </g>
+
+    <!-- Main bold display typography -->
+    <g text-anchor="middle">
+      <text x="600" y="168"
+            fill="#ffffff"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+            font-size="68"
+            font-weight="900"
+            letter-spacing="8"
+            filter="url(#text-shadow)">CAMERON ASH</text>
+
+      <!-- Subtle dark glass pill for crisp subtitle contrast -->
+      <rect x="336" y="212" width="528" height="32" rx="16"
+            fill="#060913" fill-opacity="0.78"
+            stroke="#93c5fd" stroke-opacity="0.28" stroke-width="1"/>
+
+      <text x="600" y="232.5"
+            fill="#e0ecff"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="12.5"
+            font-weight="600"
+            letter-spacing="2.4">SOFTWARE  ·  AI TOOLS  ·  CLOUD  ·  SPORTS ANALYTICS</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="19"
+        fill="none" stroke="url(#border-grad)" stroke-width="1.5"/>
+</svg>
